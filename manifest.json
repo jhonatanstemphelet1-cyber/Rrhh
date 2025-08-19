@@ -1,0 +1,15 @@
+{
+  "name": "Selecci\u00f3n Talentos \u00b7 Jhonatan Stemphelet",
+  "short_name": "ST",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#F5F7FB",
+  "theme_color": "#11326E",
+  "icons": [
+    {
+      "src": "/assets/favicon.png",
+      "sizes": "256x256",
+      "type": "image/png"
+    }
+  ]
+}

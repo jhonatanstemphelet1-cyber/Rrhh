@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "updated": "2025-08-19T20:08:24.212614Z"
+  },
+  "filters": {
+    "zonas": [
+      "Montevideo y Canelones",
+      "Colonia",
+      "Maldonado",
+      "Salto"
+    ],
+    "categorias": [
+      "Industria",
+      "Comercio",
+      "Logística",
+      "Salud",
+      "Administración"
+    ]
+  },
+  "items": [
+    {
+      "id": "1327",
+      "titulo": "Lic. en Psicología (RRHH)",
+      "zona": "Montevideo y Canelones",
+      "categoria": "Administración",
+      "estado": "Abierto",
+      "resumen": "Supervisión procesos soft de RRHH. Zona Oeste MVD.",
+      "detalle": "Gestión de entrevistas, indicadores y soporte a procesos de clima.",
+      "publicado": "2025-08-15"
+    },
+    {
+      "id": "1326",
+      "titulo": "Elevadorista (Libreta H)",
+      "zona": "Montevideo y Canelones",
+      "categoria": "Logística",
+      "estado": "Abierto",
+      "resumen": "Punta de Rieles. Turno 14–22.",
+      "detalle": "Movimientos, control de pallet, seguridad y checklists.",
+      "publicado": "2025-08-14"
+    },
+    {
+      "id": "1325",
+      "titulo": "Operario de mantenimiento",
+      "zona": "Montevideo y Canelones",
+      "categoria": "Industria",
+      "estado": "Abierto",
+      "resumen": "Curtiembre. Preventivo/correctivo. Nuevo París.",
+      "detalle": "Mecánica ligera, orden 5S y seguridad.",
+      "publicado": "2025-08-13"
+    },
+    {
+      "id": "1330",
+      "titulo": "Operarios eventuales",
+      "zona": "Colonia",
+      "categoria": "Logística",
+      "estado": "Abierto",
+      "resumen": "Juan Lacaze. Carga/descarga, zafra.",
+      "detalle": "Rotativos. Se valoran libres G2/G3.",
+      "publicado": "2025-08-12"
+    },
+    {
+      "id": "1329",
+      "titulo": "Cuidadoras",
+      "zona": "Colonia",
+      "categoria": "Salud",
+      "estado": "Abierto",
+      "resumen": "Cuidado de personas mayores.",
+      "detalle": "Turnos rotativos. Experiencia previa.",
+      "publicado": "2025-08-11"
+    },
+    {
+      "id": "1328",
+      "titulo": "Cajera Vendedora",
+      "zona": "Colonia",
+      "categoria": "Comercio",
+      "estado": "Abierto",
+      "resumen": "Atención, caja, reposición.",
+      "detalle": "Manejo de POS, cierres y stock.",
+      "publicado": "2025-08-10"
+    }
+  ]
+}
